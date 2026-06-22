@@ -1,0 +1,63 @@
+Privacy Policy for Sentinel
+
+This Privacy Policy explains how Sentinel ("the Bot") collects, uses, and protects your data when you invite it to your Discord server or use its commands. By using Sentinel, you agree to the collection and use of information in accordance with this policy.
+
+1. Information We Collect
+To provide its economy and fun features, Sentinel must collect and store specific pieces of data from Discord. We strictly collect only what is necessary for the Bot to function.
+
+Discord User IDs: Used to uniquely identify you to save your economy balance, inventory, experience points (XP), and user-specific settings.
+
+Discord Server (Guild) IDs: Used to store server-specific configurations, such as custom prefixes, disabled commands, or economy multipliers.
+
+Command Usage Data: We may temporarily store timestamps of when you use commands to enforce cooldowns and prevent spam/abuse.
+
+What We Do NOT Collect: Sentinel does not read, log, or store the content of your personal messages unless a command explicitly requires text input to function (e.g., an 8ball or custom text command), and even then, that text is processed in real-time and immediately discarded.
+
+2. How We Use Your Data
+The data we collect is used solely for the operation and improvement of Sentinel. Specifically, we use it to:
+
+Maintain and operate the virtual economy (tracking balances, items, and stats).
+
+Execute fun commands and interactive games.
+
+Save user and server preferences.
+
+Enforce our Terms of Service (e.g., maintaining a blacklist for abusive users).
+
+3. Data Sharing and Disclosure
+We respect your privacy. Sentinel does not sell, trade, or rent your data to any third parties.
+
+We will only disclose data if:
+
+Required to do so by law or subpoena.
+
+Required to comply with Discord’s Developer Terms of Service.
+
+Necessary to protect the rights, property, or safety of the Bot, its developers, or its users.
+
+4. Data Storage and Security
+Your data is stored securely on our database hosted by [Insert Hosting Provider, e.g., MongoDB Atlas, Heroku, a VPS]. While we implement standard security measures to protect your information, please be aware that no method of electronic storage is 100% secure, and we cannot guarantee absolute data security.
+
+5. Data Retention and Deletion
+Your data is kept for as long as Sentinel is in your server or you continue to interact with its economy system.
+
+Requesting Deletion:
+If you wish to have your user data (economy balances, inventory, etc.) completely erased from our database, you can:
+
+Use the [Insert command, e.g., /deletedata] command within Discord.
+
+Join our Support Server and open a ticket requesting data deletion.
+
+Contact the developer directly.
+
+Note: Deleting your data is permanent and will result in the total loss of all virtual currency and items associated with Sentinel.
+
+6. Changes to this Policy
+We may update our Privacy Policy from time to time. Any changes will be announced in the official Sentinel support server. We encourage you to review this policy periodically for any updates.
+
+7. Contact Us
+If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us at:
+
+Support Server: https://discord.gg/f2V5cMCBaS
+
+Developer Contact: @doglahunter. ( 278989469569253387 )
